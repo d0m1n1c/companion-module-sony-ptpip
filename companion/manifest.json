@@ -1,0 +1,7 @@
+{
+  "type": "connection", "id": "sony-ptpip", "name": "Sony Direct PTP/IP (Experimental)",
+  "shortname": "Sony PTP", "description": "SDK-free experimental Sony Wi-Fi control",
+  "version": "0.1.0", "license": "MIT", "repository": "", "bugs": "", "maintainers": [{ "name": "Dominic" }],
+  "runtime": { "type": "node22", "api": "nodejs-ipc", "apiVersion": "2.0.4", "entrypoint": "../src/main.js" },
+  "manufacturer": "Sony", "products": ["Direct PTP/IP (Experimental)"], "legacyIds": [], "keywords": ["camera", "wifi"]
+}
